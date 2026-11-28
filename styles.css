@@ -59,26 +59,35 @@ nav.main a:hover,nav.main a.active{color:var(--gold)}
 .dark .card{background:var(--navy2);border-color:rgba(255,255,255,.12);color:#EDF1FA}
 .dark .card p{color:#C3CFEA}
 
-/* Rubriks — glossy color panels, one color per rubrik (Fedo's direction Nov 27, 2026) */
-.rubrik{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.28);border-radius:18px;padding:30px 28px 32px;color:#fff;background:linear-gradient(150deg,#3E8BFF,#075CE5 45%,#043F9E);box-shadow:0 14px 30px rgba(7,27,74,.28),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -18px 30px rgba(0,0,0,.18);transition:transform .25s ease,box-shadow .25s ease}
-.rubrik::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.38) 0%,rgba(255,255,255,.10) 38%,rgba(255,255,255,0) 58%);pointer-events:none}
-.rubrik:hover{transform:translateY(-5px);box-shadow:0 22px 40px rgba(7,27,74,.34),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -18px 30px rgba(0,0,0,.18)}
-.rubrik>*{position:relative;z-index:1}
-.rubrik .num{position:absolute;top:6px;right:16px;z-index:0;font-family:'Anton',Arial,sans-serif;font-size:4.4rem;line-height:1;color:rgba(255,255,255,.20);letter-spacing:0}
-.rubrik h3{font-size:1.5rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.30);margin-bottom:.4em}
-.rubrik p{color:rgba(255,255,255,.93)}
-.rubrik .tags{display:inline-block;margin-top:14px;font-size:.82rem;color:#fff;font-weight:600;letter-spacing:.06em;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.38);padding:5px 13px;border-radius:999px}
-.rubrik.red{background:linear-gradient(150deg,#F43B4E,#E20D24 45%,#9E0A1B)}
-.rubrik.blue{background:linear-gradient(150deg,#3E8BFF,#075CE5 45%,#043F9E)}
-.rubrik.violet{background:linear-gradient(150deg,#A55BFF,#7B2FE0 45%,#4E1A96)}
-.rubrik.navy{background:linear-gradient(150deg,#2A4A8F,#0A2566 50%,#050F2E)}
-.rubrik.green{background:linear-gradient(150deg,#35C37E,#159A5C 45%,#0B6B3E)}
-.rubrik.gold{background:linear-gradient(150deg,#F6CE55,#E1AD24 45%,#A97A08);color:var(--navy);border-color:rgba(7,27,74,.18)}
-.rubrik.gold h3{color:var(--navy);text-shadow:none}
-.rubrik.gold p{color:rgba(7,27,74,.85)}
-.rubrik.gold .num{color:rgba(7,27,74,.16)}
-.rubrik.gold .tags{color:var(--navy);background:rgba(7,27,74,.10);border-color:rgba(7,27,74,.28)}
-@media (max-width:560px){.rubrik .num{top:auto;bottom:10px;right:14px;font-size:3rem}}
+/* Rubriks + Pillars — GLASS GLOSS v2 (Fedo rejected v1 as still flat, Nov 27, 2026):
+   specular bloom, beveled edges, colored glow shadow, glass pill tags */
+.rubrik,.pillar{position:relative;overflow:hidden;border-radius:20px;padding:32px 28px 34px;color:#fff;border:1px solid rgba(255,255,255,.38);transition:transform .25s ease,box-shadow .25s ease}
+.rubrik{background:linear-gradient(155deg,#57A5FF,#075CE5 48%,#03357F);box-shadow:0 20px 38px -10px var(--glow,rgba(7,92,229,.45)),inset 0 2px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(0,0,0,.22),inset 0 18px 28px rgba(255,255,255,.14),inset 0 -22px 34px rgba(0,0,0,.22)}
+.rubrik::before,.pillar::before{content:"";position:absolute;inset:0;z-index:0;background:radial-gradient(130% 95% at 12% -10%,rgba(255,255,255,.55) 0%,rgba(255,255,255,.12) 42%,rgba(255,255,255,0) 60%),linear-gradient(180deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 46%);pointer-events:none}
+.rubrik::after,.pillar::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(0deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,0) 30%);pointer-events:none}
+.rubrik:hover,.pillar:hover{transform:translateY(-6px)}
+.rubrik:hover{box-shadow:0 28px 48px -12px var(--glow,rgba(7,92,229,.45)),inset 0 2px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(0,0,0,.22),inset 0 18px 28px rgba(255,255,255,.14),inset 0 -22px 34px rgba(0,0,0,.22)}
+.rubrik>*,.pillar>*{position:relative;z-index:2}
+.rubrik .num,.pillar .num{position:absolute;top:2px;right:14px;z-index:1;font-family:'Anton',Arial,sans-serif;font-size:5.4rem;line-height:1;color:rgba(255,255,255,.25);letter-spacing:0}
+.rubrik h3{font-size:1.6rem;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.35);margin-bottom:.4em}
+.rubrik p{color:rgba(255,255,255,.94)}
+.rubrik .tags{display:inline-block;margin-top:14px;font-size:.82rem;color:#fff;font-weight:600;letter-spacing:.06em;background:linear-gradient(180deg,rgba(255,255,255,.30),rgba(255,255,255,.10));border:1px solid rgba(255,255,255,.45);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 2px 6px rgba(0,0,0,.15);padding:5px 13px;border-radius:999px}
+.rubrik.red{background:linear-gradient(155deg,#FF5A68,#E20D24 48%,#8F0817);--glow:rgba(226,13,36,.45)}
+.rubrik.blue{background:linear-gradient(155deg,#57A5FF,#075CE5 48%,#03357F);--glow:rgba(7,92,229,.45)}
+.rubrik.violet{background:linear-gradient(155deg,#BC7FFF,#7B2FE0 48%,#3F1478);--glow:rgba(123,47,224,.48)}
+.rubrik.navy{background:linear-gradient(155deg,#3D63B0,#0A2566 52%,#030A24);--glow:rgba(7,27,74,.55)}
+.rubrik.green{background:linear-gradient(155deg,#4BD894,#159A5C 48%,#07522E);--glow:rgba(21,154,92,.45)}
+.rubrik.gold{background:linear-gradient(155deg,#FFDD77,#E1AD24 48%,#8F6604);--glow:rgba(225,173,36,.50);color:var(--navy);border-color:rgba(7,27,74,.20)}
+.rubrik.gold h3{color:var(--navy);text-shadow:0 1px 0 rgba(255,255,255,.35)}
+.rubrik.gold p{color:rgba(7,27,74,.88)}
+.rubrik.gold .num{color:rgba(7,27,74,.20)}
+.rubrik.gold .tags{color:var(--navy);background:linear-gradient(180deg,rgba(255,255,255,.38),rgba(255,255,255,.10));border-color:rgba(7,27,74,.30);box-shadow:inset 0 1px 0 rgba(255,255,255,.60)}
+.pillar{background:linear-gradient(155deg,#2A4A8F,#0A2566 52%,#040C26);box-shadow:0 20px 38px -10px rgba(7,27,74,.55),inset 0 2px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(0,0,0,.30),inset 0 18px 28px rgba(255,255,255,.10),inset 0 -22px 34px rgba(0,0,0,.25)}
+.pillar:hover{box-shadow:0 28px 48px -12px rgba(7,27,74,.55),inset 0 2px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(0,0,0,.30),inset 0 18px 28px rgba(255,255,255,.10),inset 0 -22px 34px rgba(0,0,0,.25)}
+.pillar h3{color:var(--gold);text-shadow:0 2px 6px rgba(0,0,0,.40)}
+.pillar p{color:#C9D5F2}
+.pillar .num{color:rgba(225,173,36,.30)}
+@media (max-width:560px){.rubrik .num,.pillar .num{top:auto;bottom:8px;right:12px;font-size:3.2rem}}
 
 /* Watch posters */
 .poster{border-radius:14px;overflow:hidden;background:var(--navy);color:#fff;display:flex;flex-direction:column;min-height:340px;box-shadow:0 4px 16px rgba(7,27,74,.18)}
