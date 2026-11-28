@@ -78,6 +78,7 @@ nav.main a:hover,nav.main a.active{color:var(--gold)}
 .rubrik.gold p{color:rgba(7,27,74,.85)}
 .rubrik.gold .num{color:rgba(7,27,74,.16)}
 .rubrik.gold .tags{color:var(--navy);background:rgba(7,27,74,.10);border-color:rgba(7,27,74,.28)}
+@media (max-width:560px){.rubrik .num{top:auto;bottom:10px;right:14px;font-size:3rem}}
 
 /* Watch posters */
 .poster{border-radius:14px;overflow:hidden;background:var(--navy);color:#fff;display:flex;flex-direction:column;min-height:340px;box-shadow:0 4px 16px rgba(7,27,74,.18)}
