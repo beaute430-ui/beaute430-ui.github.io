@@ -77,7 +77,8 @@ nav.main a:hover,nav.main a.active{color:var(--gold)}
 .rubrik.blue{background:linear-gradient(155deg,#57A5FF,#075CE5 48%,#03357F);--glow:rgba(7,92,229,.45)}
 .rubrik.violet{background:linear-gradient(155deg,#BC7FFF,#7B2FE0 48%,#3F1478);--glow:rgba(123,47,224,.48)}
 .rubrik.navy{background:linear-gradient(155deg,#3D63B0,#0A2566 52%,#030A24);--glow:rgba(7,27,74,.55)}
-.rubrik.green{background:linear-gradient(155deg,#4BD894,#159A5C 48%,#07522E);--glow:rgba(21,154,92,.45)}
+.rubrik.green{background:linear-gradient(155deg,#34D399,#059669 48%,#065F46);--glow:rgba(5,150,105,.45)}
+.rubrik.sante{background:linear-gradient(155deg,#3ED97E,#0E9F4E 48%,#076B32);--glow:rgba(14,159,78,.45)}
 .rubrik.gold{background:linear-gradient(155deg,#FFDD77,#E1AD24 48%,#8F6604);--glow:rgba(225,173,36,.50);color:var(--navy);border-color:rgba(7,27,74,.20)}
 .rubrik.gold h3{color:var(--navy);text-shadow:0 1px 0 rgba(255,255,255,.35)}
 .rubrik.gold p{color:rgba(7,27,74,.88)}
@@ -96,6 +97,10 @@ nav.main a:hover,nav.main a.active{color:var(--gold)}
 .poster .chip{background:var(--red);color:#fff;font-family:'Barlow Condensed',Arial,sans-serif;font-weight:700;letter-spacing:.14em;padding:4px 12px;border-radius:999px;font-size:.8rem;text-transform:uppercase}
 .poster .chip.gold{background:var(--gold);color:var(--navy)}
 .poster .chip.blue{background:var(--blue)}
+.poster .chip.violet{background:#7B2FE0}
+.poster .chip.navy{background:var(--navy)}
+.poster .chip.emerald{background:#059669}
+.poster .chip.sante{background:#0E9F4E}
 .poster img.badge-sm{width:52px;height:52px}
 .poster .hook{font-family:'Anton',Arial,sans-serif;font-size:2.15rem;line-height:1.08;padding:26px 20px 6px;text-transform:uppercase}
 .poster .hook .gold{color:var(--gold)}
