@@ -193,3 +193,28 @@ main .section h2::after{content:"";display:block;width:72px;height:4px;margin-to
 .photo-band figcaption .kicker{margin:0;color:var(--gold-hi)}
 .about-photo img{width:100%;max-width:430px;aspect-ratio:4/3.4;object-fit:cover;border-radius:16px;border:1px solid #f7f2e82e;box-shadow:0 0 0 1px #e1ad2452,0 18px 44px #02081780}
 @media(max-width:680px){.photo-band img{aspect-ratio:16/10}.photo-band.slim img{aspect-ratio:16/9}.about-photo img{max-width:100%}}
+
+/* Fix round 2: designed posters show in full, edge to edge, never cropped.
+   The poster media box takes the poster's native 16/9 ratio and the image is
+   contained, so the whole hook and the poster's own badge stay visible. */
+.thumb{aspect-ratio:16/9;background:var(--navy)}
+.thumb img{object-fit:contain;transform:none}
+.thumb:hover img{transform:none}
+/* Play button moves to the centre so it never covers a poster's corner badge. */
+.play{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%)}
+
+/* The two faces of San 9: founder feature + Ti Bigarèt card, stacked, no overlap. */
+.hero-side{display:grid;gap:16px;align-content:start}
+.tibi-card{display:flex;gap:15px;align-items:center;background:#101f45;border:1px solid #536486;border-radius:13px;padding:13px 16px 13px 13px;box-shadow:inset 0 1px 0 #fff6e45f,0 0 0 1px #e1ad2452,0 16px 40px #02091870}
+.tibi-card img{width:92px;height:92px;flex:none;object-fit:cover;border-radius:10px;border:1px solid #e1ad2466;background:#fff;display:block}
+.tibi-card .kicker{margin:0 0 3px}
+.tibi-card strong{display:block;font:1.45rem/1.05 var(--serif);color:#fff}
+.tibi-card span:last-child{color:#cbd7f0;font-size:.86rem}
+
+/* About: the two faces stacked in matching gold frames with captions. */
+.about-faces{display:grid;gap:18px}
+.about-faces figure{margin:0}
+.about-faces figcaption{margin-top:9px;font-size:.9rem;color:var(--muted)}
+.about-faces figcaption strong{display:block;font:1.25rem/1.1 var(--serif);color:var(--text)}
+.about-faces .tibi-photo img{width:100%;max-width:430px;aspect-ratio:1/1;object-fit:cover;border-radius:16px;border:1px solid #f7f2e82e;box-shadow:0 0 0 1px #e1ad2452,0 18px 44px #02081780;display:block;background:#fff}
+@media(max-width:680px){.about-faces .tibi-photo img{max-width:100%}}

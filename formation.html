@@ -76,8 +76,8 @@
   .f-courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 34px; }
   .f-course { background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
     box-shadow: 0 4px 18px rgba(7,27,74,.07); display: flex; flex-direction: column; }
-  .f-thumb { position: relative; aspect-ratio: 16 / 9; min-height: 180px; background: linear-gradient(150deg, var(--navy2), var(--navy)); overflow: hidden; }
-  .f-thumb img.photo { width: 100%; height: 100%; object-fit: cover; }
+  .f-thumb { position: relative; aspect-ratio: 16 / 9; background: linear-gradient(150deg, var(--navy2), var(--navy)); overflow: hidden; }
+  .f-thumb img.photo { width: 100%; height: 100%; object-fit: contain; }
   .f-thumb .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,27,74,.05) 40%, rgba(7,27,74,.78)); }
   .f-thumb .chip { position: absolute; top: 14px; left: 14px; background: var(--red); color: #fff;
     font-family: 'Barlow Condensed', Arial, sans-serif; font-weight: 700; letter-spacing: .14em;
