@@ -211,10 +211,14 @@ main .section h2::after{content:"";display:block;width:72px;height:4px;margin-to
 .tibi-card strong{display:block;font:1.45rem/1.05 var(--serif);color:#fff}
 .tibi-card span:last-child{color:#cbd7f0;font-size:.86rem}
 
-/* About: the two faces stacked in matching gold frames with captions. */
+/* About: the two faces stacked in matching gold frames with captions.
+   The ratio lives on the frame (same pattern as .thumb); the img fills it. */
 .about-faces{display:grid;gap:18px}
 .about-faces figure{margin:0}
 .about-faces figcaption{margin-top:9px;font-size:.9rem;color:var(--muted)}
 .about-faces figcaption strong{display:block;font:1.25rem/1.1 var(--serif);color:var(--text)}
-.about-faces .tibi-photo img{width:100%;max-width:430px;aspect-ratio:1/1;object-fit:cover;border-radius:16px;border:1px solid #f7f2e82e;box-shadow:0 0 0 1px #e1ad2452,0 18px 44px #02081780;display:block;background:#fff}
-@media(max-width:680px){.about-faces .tibi-photo img{max-width:100%}}
+.about-faces .face-frame{display:block;overflow:hidden;width:100%;max-width:430px;border-radius:16px;border:1px solid #f7f2e82e;box-shadow:0 0 0 1px #e1ad2452,0 18px 44px #02081780;background:#fff}
+.about-faces .face-frame.fedo{aspect-ratio:4/3.4}
+.about-faces .face-frame.tibi{aspect-ratio:1/1}
+.about-faces .face-frame img{width:100%;height:100%;max-width:none;object-fit:cover;display:block;border:0;border-radius:0;box-shadow:none}
+@media(max-width:680px){.about-faces .face-frame{max-width:100%}}
