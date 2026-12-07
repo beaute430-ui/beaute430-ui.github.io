@@ -169,3 +169,27 @@ body>main>.wrap.section{
 .primary:hover{background:linear-gradient(175deg,#fff8ee32,transparent 54%),linear-gradient(#c72843,#82182b)}
 
 .editorial-article{padding:clamp(22px,4vw,38px);margin-inline:auto;max-width:780px}.editorial-article p{line-height:1.75}.form-panel #open-email{margin-bottom:.4rem}
+
+/* Photo update + gold dressing — Dec 7, 2026.
+   Same concept and structure: real photography where it belongs,
+   Warm Gold worked through the existing Liquid Gloss finish. */
+:root{--gold:#e1ad24;--gold-hi:#f7d774}
+.kicker::before{content:"";display:inline-block;width:26px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--gold),var(--gold-hi));vertical-align:middle;margin-right:10px}
+main .section h2::after{content:"";display:block;width:72px;height:4px;margin-top:14px;border-radius:2px;background:linear-gradient(90deg,var(--gold) 0%,var(--gold-hi) 55%,var(--signal) 100%)}
+.play{background:linear-gradient(180deg,#f9dc7e 0%,var(--gold) 55%,#c08d07 100%);color:#071b4a;border-color:#ffe9a8;box-shadow:0 5px 16px #0007,inset 0 1px 0 #fffbeF}
+.work-card::before,.service-grid article::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;z-index:2;background:linear-gradient(90deg,var(--gold) 0%,var(--gold-hi) 50%,var(--gold) 100%)}
+.work-card{transition:transform .25s ease,box-shadow .25s ease}
+.work-card:hover{transform:translateY(-4px);box-shadow:inset 0 1px 0 #fff6e45f,0 18px 42px #02081785,0 0 0 1px #e1ad243d}
+.thumb{box-shadow:inset 0 0 0 1px #e1ad2433}
+.price{color:#f0cd6d}
+.split-band{border-top:3px solid var(--gold)}
+.founder-feature{box-shadow:inset 0 1px 0 #fff6e45f,0 0 0 1px #e1ad2452,0 22px 53px #0209188f}
+.photo-band-sec{padding-top:clamp(30px,4.5vw,48px)}
+.photo-band{margin:0;position:relative;border-radius:16px;overflow:hidden;border:1px solid #f7f2e82e;box-shadow:inset 0 1px 0 #fff6e45f,0 0 0 1px #e1ad2426,0 16px 40px #02081770}
+.photo-band img{width:100%;height:auto;aspect-ratio:16/8.4;object-fit:cover;display:block}
+.photo-band.slim{margin-bottom:26px}
+.photo-band.slim img{aspect-ratio:16/7}
+.photo-band figcaption{position:absolute;left:16px;bottom:14px;background:#071b4ad9;border:1px solid #e1ad2466;border-radius:999px;padding:.45rem .95rem}
+.photo-band figcaption .kicker{margin:0;color:var(--gold-hi)}
+.about-photo img{width:100%;max-width:430px;aspect-ratio:4/3.4;object-fit:cover;border-radius:16px;border:1px solid #f7f2e82e;box-shadow:0 0 0 1px #e1ad2452,0 18px 44px #02081780}
+@media(max-width:680px){.photo-band img{aspect-ratio:16/10}.photo-band.slim img{aspect-ratio:16/9}.about-photo img{max-width:100%}}
