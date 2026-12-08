@@ -101,6 +101,42 @@
   .trust span::before { content: '\2713 '; color: var(--red); }
   .price-big { font-family: 'DM Serif Display', Georgia, serif; font-size: 2.2rem; color: var(--navy); }
   .module li { margin: 6px 0 6px 18px; color: #2A3247; }
+  /* Òf espesyal: AI pou òganizasyon (fòmasyon an ekip, sou Zoom) */
+  .f-offer-card { background: linear-gradient(160deg, var(--navy2), var(--navy) 60%); color: #EDF1FA;
+    border: 3px solid var(--gold); border-radius: 20px; padding: 40px 42px;
+    box-shadow: 0 18px 44px rgba(7,27,74,.28); }
+  .f-offer-card .kicker { color: var(--gold); }
+  .f-offer-card h2 { color: #fff; text-align: left; font-size: clamp(2rem, 4.5vw, 2.9rem); }
+  .f-offer-card .lead { font-size: 1.18rem; color: #fff; font-weight: 600; margin-top: .2em; }
+  .f-offer-card .aud { color: #cfd6ea; margin-top: .4em; max-width: 44em; }
+  .f-offer-band { display: inline-block; margin-top: 20px; background: var(--red); color: #fff;
+    font-family: 'Barlow Condensed', Arial, sans-serif; font-weight: 700; letter-spacing: .14em;
+    padding: 7px 18px; border-radius: 999px; font-size: .95rem; text-transform: uppercase; }
+  .f-offer-h { font-family: 'Barlow Condensed', Arial, sans-serif; font-weight: 700; letter-spacing: .18em;
+    color: var(--gold); text-transform: uppercase; font-size: 1rem; margin: 30px 0 14px; }
+  .f-practice { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 26px; }
+  .f-practice .item { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.13);
+    border-left: 4px solid var(--gold); border-radius: 12px; padding: 16px 18px; }
+  .f-practice .num { font-family: 'Anton', Arial, sans-serif; color: var(--gold); font-size: 1.3rem; line-height: 1; }
+  .f-practice h3 { color: #fff; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400;
+    font-size: 1.22rem; margin: 6px 0 .25em; }
+  .f-practice p { color: #cfd6ea; font-size: .96rem; }
+  .f-take { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.13);
+    border-left: 4px solid var(--red); border-radius: 12px; padding: 16px 18px; color: #E7ECF7; }
+  .f-offer-foot { display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    flex-wrap: wrap; margin-top: 32px; border-top: 1px solid rgba(255,255,255,.16); padding-top: 26px; }
+  .f-offer-price .amount { font-family: 'DM Serif Display', Georgia, serif; font-size: 2.6rem; color: var(--gold); line-height: 1; }
+  .f-offer-price .per { font-weight: 700; color: #fff; margin-left: 8px; }
+  .f-offer-price .note { color: #cfd6ea; font-size: .92rem; margin-top: 4px; }
+  .f-offer-cta { text-align: right; }
+  .f-offer-cta .btn { font-size: 1.05rem; padding: 14px 26px; }
+  .f-offer-cta .contact { color: #cfd6ea; font-size: .95rem; margin-top: 10px; }
+  .f-offer-cta .contact a { color: #fff; font-weight: 600; }
+  @media (max-width: 760px) {
+    .f-offer-card { padding: 28px 20px; }
+    .f-practice { grid-template-columns: 1fr; }
+    .f-offer-cta { text-align: left; }
+  }
   @media (max-width: 760px) {
     .f-top .wrap { padding: 0 14px; }
     .f-top .bar { flex-wrap: wrap; gap: 8px 10px; }
@@ -168,6 +204,56 @@
       <span>Telefòn ou nan men w. Klas ou louvri.</span>
       <span>Sa w aprann isit la, ou ka vann li demen.</span>
     </div>
+  </div>
+</section>
+
+<section class="f-sec" id="oganizasyon" style="padding-top:56px">
+  <div class="wrap">
+    <article class="f-offer-card">
+      <div class="kicker">San 9 Akademi &bull; Fòmasyon AI San Fòse</div>
+      <h2>AI pou òganizasyon</h2>
+      <p class="lead">Ekri pi vit ak AI sou pwojè ekip ou ap mennen yo.</p>
+      <p class="aud">Pou legliz, asosyasyon ak òganizasyon san bi likratif, ann Ayiti kou nan dyaspora a.</p>
+      <span class="f-offer-band">Sou Zoom an dirèk &bull; 2 èdtan &bull; An Kreyòl</span>
+
+      <div class="f-offer-h">Sa w ap pratike</div>
+      <div class="f-practice">
+        <div class="item">
+          <div class="num">01</div>
+          <h3>Demann sibvansyon</h3>
+          <p>Esplike bezwen an, solisyon ou pwopoze a ak rezilta w vize yo.</p>
+        </div>
+        <div class="item">
+          <div class="num">02</div>
+          <h3>Imèl pou di donatè mèsi</h3>
+          <p>Remèsye donatè a ak detay ekip ou deja verifye sou travay la.</p>
+        </div>
+        <div class="item">
+          <div class="num">03</div>
+          <h3>Rapò pou konsèy la</h3>
+          <p>Fè yon ti bilan sou sa k fèt, sa k rete ak desizyon pou pran.</p>
+        </div>
+        <div class="item">
+          <div class="num">04</div>
+          <h3>Pòs pou rezo sosyal</h3>
+          <p>Rakonte travay k ap fèt la nan lang kominote w la konprann.</p>
+        </div>
+      </div>
+
+      <div class="f-offer-h">Sa w ap pote ale</div>
+      <p class="f-take">Yon bouyon imèl pou donatè, yon bouyon pòs, yon plan pou demann sibvansyon, ak modèl enstriksyon pou w itilize AI ankò. Verifye non ak chif yo anvan w voye. Pa mete done prive nan AI a.</p>
+
+      <div class="f-offer-foot">
+        <div class="f-offer-price">
+          <span class="amount">$400</span><span class="per">pa òganizasyon</span>
+          <div class="note">Sesyon an ak modèl yo ladan.</div>
+        </div>
+        <div class="f-offer-cta">
+          <a class="btn btn-gold" href="https://wa.me/17722099163" target="_blank" rel="noopener">Mande yon dat pou ekip ou a</a>
+          <div class="contact">WhatsApp: <a href="https://wa.me/17722099163" target="_blank" rel="noopener">(772) 209-9163</a> &bull; <a href="mailto:info@san9media.com">info@san9media.com</a></div>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
