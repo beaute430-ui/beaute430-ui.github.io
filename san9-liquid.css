@@ -11,7 +11,7 @@ body{background:var(--cream);color:var(--text);color-scheme:dark}.skip{backgroun
 header{background:linear-gradient(105deg,#0a162e,#112649 73%,#0b1b35);border-color:#354c70;box-shadow:0 5px 22px #0004}
 .logo{display:inline-flex;align-items:center;gap:9px;text-decoration:none}
 .logo img{width:47px;height:47px;object-fit:contain;clip-path:circle(48.4%);mix-blend-mode:normal}
-.brand-type{font:700 1.35rem/.92 var(--label);letter-spacing:.07em;white-space:nowrap;color:#fff}.brand-type b{color:#ff6773}.brand-type span{display:block;margin-top:6px;font:800 .58rem/1 var(--sans);letter-spacing:.37em;color:#bbcee9}
+.brand-type{font:700 1.55rem/.92 var(--label);letter-spacing:.07em;white-space:nowrap;color:#fff}.brand-type b{color:#ff6773}.brand-type span{display:block;margin-top:6px;font:800 .66rem/1 var(--sans);letter-spacing:.37em;color:#bbcee9}
 .nav-wrap nav a{color:#e1eafa}.nav-wrap nav a[aria-current],.nav-wrap nav a:hover{box-shadow:inset 0 -2px #79b3ff}.menu{color:#e9f2ff;border-color:#50688a}
 .ink{background:#071b4a}
 .hero,.inner-intro{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 84% 16%,#1e4785 0%,#122d5b 27%,transparent 61%),radial-gradient(ellipse at 6% 82%,#123463 0%,transparent 58%),linear-gradient(115deg,#071429,#071935 55%,#061025)}
@@ -31,8 +31,8 @@ header{background:linear-gradient(105deg,#0a162e,#112649 73%,#0b1b35);border-col
 .form-panel{background:var(--glass) padding-box,var(--chrome) border-box;border:1px solid transparent;border-radius:16px;color:#f1f6ff;box-shadow:0 14px 35px #0005}.form-panel .kicker{color:#a9d2ff}.form-panel input,.form-panel textarea{background:#09162d;color:#fff;border-color:#59759a}.form-panel small{color:#c4d4ed}.form-panel pre{background:#07142b;color:#ecf5ff}
 .filters button{background:#10284b;color:#f2f7ff;border-color:#5c78a0}.filters button[aria-pressed=true]{background:#1558bf;color:#fff;border-color:#93c4ff}
 .about-mark img{max-width:300px;filter:none}.about-mark{padding:10px}footer{background:#050d1c;border-top:1px solid #2c4261}
-@media(max-width:680px){.logo img{width:42px;height:42px}.logo{gap:6px}.brand-type{font-size:1.15rem}.brand-type span{font-size:.53rem}.feature{border-radius:13px}.feature>a{border-radius:8px}.about-mark img{max-width:240px}}
-@media(max-width:355px){.logo img{width:35px;height:35px}.brand-type{font-size:1rem}.brand-type span{font-size:.47rem}}
+@media(max-width:680px){.logo img{width:42px;height:42px}.logo{gap:6px}.brand-type{font-size:1.34rem}.brand-type span{font-size:.61rem}.feature{border-radius:13px}.feature>a{border-radius:8px}.about-mark img{max-width:240px}}
+@media(max-width:355px){.logo img{width:35px;height:35px}.brand-type{font-size:1.18rem}.brand-type span{font-size:.55rem}}
 
 /* Full-frame founder portrait: never crop or zoom at any width. */
 .founder-feature{position:relative}
