@@ -1,0 +1,27 @@
+/* SAN 9 Studio lettering treatment for live brand text. Logo images are unchanged. */
+.san-lettering {
+  color: inherit;
+  text-transform: uppercase;
+  font-weight: 800;
+  paint-order: stroke fill;
+  -webkit-text-stroke: clamp(.65px, .053em, 1.15px) #ff5666;
+}
+.brand-type .wm-san, .f-brand .wm .san.san-lettering, .org-root b.san-lettering {
+  display: inline;
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: uppercase;
+  color: #fff9ee;
+  paint-order: stroke fill;
+  -webkit-text-stroke: clamp(.78px, .053em, 1.15px) #ff5666;
+  text-shadow: 0 1px 0 #77152a;
+}
+.f-brand .wm .san.san-lettering { color: #071b4a; text-shadow: none; }
+@media (forced-colors: active) {
+  .san-lettering, .brand-type .wm-san, .f-brand .wm .san.san-lettering, .org-root b.san-lettering {
+    color: inherit;
+    -webkit-text-stroke: 0;
+    text-shadow: none;
+  }
+}
