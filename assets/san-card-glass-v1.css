@@ -1,0 +1,118 @@
+/* SAN 9 Media | Liquid Glass content panels, Brand Kit V5.
+   The homepage's connected rubrik boxes keep their approved, smaller treatment.
+   Use a shared finish rather than recoloring each card or touching its contents. */
+:root {
+  --s9-card-radius: 15px;
+  --s9-card-trim: #e20d24;
+  --s9-card-glint: radial-gradient(ellipse at 12% -16%, #c6ddff50, transparent 69%);
+  --s9-card-sheen: linear-gradient(164deg, #fff2 0%, #fff1 20%, transparent 54%);
+  --s9-card-face: linear-gradient(150deg, #15356c, #071b4a 61%, #050f29);
+  --s9-card-rim: #f7f2e85c;
+  --s9-card-edge: #f7f2e8bf;
+  --s9-card-shadow: 0 10px 22px #02081b45;
+}
+:is(.feature,.tibi-card,.work-card,.service-grid article,.story,.form-panel,
+  .photo-band,.about-faces .face-frame,.heroGrid figure,#ginode figure,#work .brief,
+  #lessons .card,#podcast .ep,.f-cat,.f-course,.f-offer-card,
+  .f-practice .item,.f-take,main .card) {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid var(--s9-card-rim);
+  border-top-color: var(--s9-card-edge);
+  border-bottom-color: #e20d246f;
+  border-radius: var(--s9-card-radius);
+  background: var(--s9-card-glint), var(--s9-card-sheen), var(--s9-card-face);
+  box-shadow: var(--s9-card-shadow);
+}
+/* Paint trim above flush thumbnails, without touching crop, contrast, or hit areas. */
+:is(.feature,.tibi-card,.work-card,.service-grid article,.story,.form-panel,
+  .photo-band,.about-faces .face-frame,.heroGrid figure,#ginode figure,#work .brief,
+  #lessons .card,#podcast .ep,.f-cat,.f-course,.f-offer-card,
+  .f-practice .item,.f-take,main .card)::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+  margin: 0;
+  padding: 0;
+  height: auto;
+  background: none;
+  -webkit-mask: none;
+  mask: none;
+  box-shadow: inset 3px 0 0 var(--s9-card-trim), inset 0 1px 0 var(--s9-card-edge),
+    inset 0 -1px 0 #e20d2464;
+}
+/* The old gold stripe should not compete with the shared red detail. */
+.work-card::before,.service-grid article::before { content: none; }
+.service-grid.plans article { border-top: 1px solid var(--s9-card-edge); }
+
+:is(#lessons .card,#ginode figure,.f-cat,.f-course,main .card) {
+  --s9-card-glint: radial-gradient(ellipse at 12% -16%, #fff, transparent 72%);
+  --s9-card-face: linear-gradient(150deg, #fff 20%, #f7f2e8 82%, #f0e4d2);
+  --s9-card-rim: #071b4a22;
+  --s9-card-edge: #fff;
+  --s9-card-shadow: 0 10px 22px #071b4a20;
+}
+:is(.service-grid article:nth-child(3n+2),.work-card:nth-child(3n+2),#work .brief) {
+  --s9-card-face: linear-gradient(151deg, #124b95, #0a285d 64%, #061539);
+}
+:is(.service-grid article:nth-child(3n+3),.work-card:nth-child(3n+3)) {
+  --s9-card-face: linear-gradient(150deg, #23375c, #102449 57%, #08152d);
+}
+:is(#lessons .card:nth-child(2),.f-cat.blue,.f-course:nth-child(2),main .card.svc) {
+  --s9-card-face: linear-gradient(150deg, #fff 20%, #edf5ff 79%, #dce9fd);
+}
+:is(#lessons .card:nth-child(3),.f-cat.red) {
+  --s9-card-face: linear-gradient(150deg, #fff 22%, #fff2f0 78%, #f8e4df);
+}
+.f-cat.gold { --s9-card-face: linear-gradient(150deg,#fff 19%,#fcf1d8 84%,#f5e3bb); }
+.f-cat:not(.red,.blue,.gold) { --s9-card-face: linear-gradient(150deg,#fff 32%,#f7f9fd); }
+.f-cat:is(.red,.gold,.blue) { border-top-color: var(--s9-card-edge); }
+
+/* Studio's approved cream / blue / white / red sequence. */
+#podcast .ep:nth-child(n+2) {
+  background: var(--s9-card-glint), var(--s9-card-sheen), var(--s9-card-face);
+  border-color: var(--s9-card-rim);
+  border-top-color: var(--s9-card-edge);
+  border-bottom-color: #e20d246f;
+  box-shadow: var(--s9-card-shadow);
+}
+#podcast .ep:is(:nth-child(2),:nth-child(4)) {
+  --s9-card-glint: radial-gradient(ellipse at 12% -16%, #fff, transparent 73%);
+  --s9-card-rim: #071b4a25;
+  --s9-card-edge: #fff;
+  --s9-card-shadow: 0 10px 22px #071b4a20;
+}
+#podcast .ep:nth-child(2) { --s9-card-face: linear-gradient(150deg,#fff,#f7f2e8 72%,#f0e4d2); }
+#podcast .ep:nth-child(3) { --s9-card-face: linear-gradient(145deg,#0644ac,#072457 96%); }
+#podcast .ep:nth-child(4) { --s9-card-face: linear-gradient(150deg,#fff,#f0f5ff 87%,#e0eafb); }
+#podcast .ep:nth-child(5) {
+  --s9-card-face: linear-gradient(145deg,#dd0d24,#ca0b20 72%,#b6091e);
+  --s9-card-glint: radial-gradient(ellipse at 12% -16%, #ffbbc115, transparent 69%);
+}
+/* Existing utility rules can override whole backgrounds; reset their older variants. */
+#lessons .card:nth-child(n),#ginode figure,#work .brief {
+  background: var(--s9-card-glint), var(--s9-card-sheen), var(--s9-card-face);
+  border-color: var(--s9-card-rim);
+  border-top-color: var(--s9-card-edge);
+  border-bottom-color: #e20d246f;
+  box-shadow: var(--s9-card-shadow);
+}
+#lessons .card:nth-child(n)::after { background: none; }
+@media (prefers-reduced-transparency: reduce) {
+  :is(.feature,.work-card,.service-grid article,.story,.form-panel) { backdrop-filter: none; }
+  :root { --s9-card-glint: linear-gradient(transparent, transparent); }
+}
+@media (forced-colors: active) {
+  :is(.feature,.tibi-card,.work-card,.service-grid article,.story,.form-panel,
+    .photo-band,.about-faces .face-frame,.heroGrid figure,#ginode figure,#work .brief,
+    #lessons .card,#podcast .ep,.f-cat,.f-course,.f-offer-card,
+    .f-practice .item,.f-take,main .card) { border-color: CanvasText; }
+}
+/* Academy cards' existing 300px grid track exceeds a 320px phone's inset column. */
+@media (max-width: 350px) {
+  .f-main :is(.f-courses,.grid-2) { grid-template-columns: minmax(0, 1fr); }
+  .f-main :is(.f-course,.card) { overflow-wrap: anywhere; }
+}
