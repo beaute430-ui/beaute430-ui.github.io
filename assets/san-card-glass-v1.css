@@ -7,9 +7,12 @@
   --s9-card-glint: radial-gradient(ellipse at 12% -16%, #c6ddff50, transparent 69%);
   --s9-card-sheen: linear-gradient(164deg, #fff2 0%, #fff1 20%, transparent 54%);
   --s9-card-face: linear-gradient(150deg, #15356c, #071b4a 61%, #050f29);
-  --s9-card-rim: #f7f2e85c;
-  --s9-card-edge: #f7f2e8bf;
-  --s9-card-shadow: 0 10px 22px #02081b45;
+  --s9-card-rim: #c5ddff68;
+  --s9-card-ink: #fff;
+  --s9-card-copy: #edf4ff;
+  --s9-card-bevel: #02091c4a;
+  --s9-card-edge: #eaf4ffb8;
+  --s9-card-shadow: 0 3px 0 #030b206b, 0 13px 24px #02081b50;
 }
 :is(.feature,.tibi-card,.work-card,.service-grid article,.story,.form-panel,
   .photo-band,.about-faces .face-frame,.heroGrid figure,#ginode figure,#work .brief,
@@ -41,8 +44,8 @@
   background: none;
   -webkit-mask: none;
   mask: none;
-  box-shadow: inset 3px 0 0 var(--s9-card-trim), inset 0 1px 0 var(--s9-card-edge),
-    inset 0 -1px 0 #e20d2464;
+  box-shadow: inset 5px 0 0 var(--s9-card-trim), inset 0 2px 0 var(--s9-card-edge),
+    inset 0 -2px 0 #e20d2464, inset 0 -7px 0 var(--s9-card-bevel);
 }
 /* The old gold stripe should not compete with the shared red detail. */
 .work-card::before,.service-grid article::before { content: none; }
@@ -50,10 +53,13 @@
 
 :is(#lessons .card,#ginode figure,.f-cat,.f-course,main .card) {
   --s9-card-glint: radial-gradient(ellipse at 12% -16%, #fff, transparent 72%);
-  --s9-card-face: linear-gradient(150deg, #fff 20%, #f7f2e8 82%, #f0e4d2);
+  --s9-card-face: linear-gradient(150deg, #fff 24%, #f3f7ff 80%, #e8f0ff);
   --s9-card-rim: #071b4a22;
   --s9-card-edge: #fff;
-  --s9-card-shadow: 0 10px 22px #071b4a20;
+  --s9-card-shadow: 0 3px 0 #071b4a19, 0 13px 25px #071b4a1d;
+  --s9-card-bevel: #071b4a0b;
+  --s9-card-ink: #071b4a;
+  --s9-card-copy: #12294e;
 }
 :is(.service-grid article:nth-child(3n+2),.work-card:nth-child(3n+2),#work .brief) {
   --s9-card-face: linear-gradient(151deg, #124b95, #0a285d 64%, #061539);
@@ -65,13 +71,13 @@
   --s9-card-face: linear-gradient(150deg, #fff 20%, #edf5ff 79%, #dce9fd);
 }
 :is(#lessons .card:nth-child(3),.f-cat.red) {
-  --s9-card-face: linear-gradient(150deg, #fff 22%, #fff2f0 78%, #f8e4df);
+  --s9-card-face: linear-gradient(150deg, #fff 26%, #fff4f5 81%, #fce7eb);
 }
-.f-cat.gold { --s9-card-face: linear-gradient(150deg,#fff 19%,#fcf1d8 84%,#f5e3bb); }
+.f-cat.gold { --s9-card-face: linear-gradient(150deg,#fff 32%,#fbfcff 83%,#f6f4ec); }
 .f-cat:not(.red,.blue,.gold) { --s9-card-face: linear-gradient(150deg,#fff 32%,#f7f9fd); }
 .f-cat:is(.red,.gold,.blue) { border-top-color: var(--s9-card-edge); }
 
-/* Studio's approved cream / blue / white / red sequence. */
+/* Studio's dedicated cool white / blue / white / red sequence. */
 #podcast .ep:nth-child(n+2) {
   background: var(--s9-card-glint), var(--s9-card-sheen), var(--s9-card-face);
   border-color: var(--s9-card-rim);
@@ -83,14 +89,19 @@
   --s9-card-glint: radial-gradient(ellipse at 12% -16%, #fff, transparent 73%);
   --s9-card-rim: #071b4a25;
   --s9-card-edge: #fff;
-  --s9-card-shadow: 0 10px 22px #071b4a20;
+  --s9-card-shadow: 0 3px 0 #071b4a19, 0 13px 25px #071b4a1d;
+  --s9-card-bevel: #071b4a0b;
+  --s9-card-ink: #071b4a;
+  --s9-card-copy: #12294e;
 }
-#podcast .ep:nth-child(2) { --s9-card-face: linear-gradient(150deg,#fff,#f7f2e8 72%,#f0e4d2); }
+#podcast .ep:nth-child(2) { --s9-card-face: linear-gradient(150deg,#fff 18%,#eff6ff 73%,#e0edff); }
 #podcast .ep:nth-child(3) { --s9-card-face: linear-gradient(145deg,#0644ac,#072457 96%); }
 #podcast .ep:nth-child(4) { --s9-card-face: linear-gradient(150deg,#fff,#f0f5ff 87%,#e0eafb); }
 #podcast .ep:nth-child(5) {
-  --s9-card-face: linear-gradient(145deg,#dd0d24,#ca0b20 72%,#b6091e);
-  --s9-card-glint: radial-gradient(ellipse at 12% -16%, #ffbbc115, transparent 69%);
+  --s9-card-face: linear-gradient(145deg,#c20b21,#b5071d 72%,#a3091c);
+  --s9-card-glint: radial-gradient(ellipse at 12% -16%, #ffbbc119, transparent 69%);
+  --s9-card-sheen: linear-gradient(164deg, #ffffff0c, transparent 46%);
+  --s9-card-copy: #fff;
 }
 /* Existing utility rules can override whole backgrounds; reset their older variants. */
 #lessons .card:nth-child(n),#ginode figure,#work .brief {
@@ -115,4 +126,25 @@
 @media (max-width: 350px) {
   .f-main :is(.f-courses,.grid-2) { grid-template-columns: minmax(0, 1fr); }
   .f-main :is(.f-course,.card) { overflow-wrap: anywhere; }
+}
+
+/* Crisp type and comfortable leading on the glass surfaces; content stays unchanged. */
+:is(.feature,.tibi-card,.work-card,.service-grid article,.story,.form-panel,
+  .photo-band,.about-faces .face-frame,.heroGrid figure,#ginode figure,#work .brief,
+  #lessons .card,#podcast .ep,.f-cat,.f-course,.f-offer-card,
+  .f-practice .item,.f-take,main .card)
+  :is(h2,h3,h4,figcaption) { color: var(--s9-card-ink); }
+:is(.feature,.tibi-card,.work-card,.service-grid article,.story,.form-panel,
+  .f-cat,.f-course,.f-offer-card,.f-practice .item,.f-take,main .card)
+  p:not(.status,.eyebrow,.kicker),
+#lessons .card p:not(.status,.eyebrow,.kicker),
+#podcast .ep p {
+  color: var(--s9-card-copy);
+  font-size: max(1rem, 1em);
+  line-height: 1.53;
+}
+#podcast .ep b { color: var(--s9-card-ink); }
+:is(.service-grid article,.f-cat,.f-course,.f-offer-card) {
+  padding-block-start: max(22px, 1.36em);
+  padding-block-end: max(22px, 1.36em);
 }
