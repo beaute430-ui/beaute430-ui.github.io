@@ -1,0 +1,95 @@
+/* San 9 Akademi, Kou 1 local test build.
+   Design tokens follow san9-liquid.css: Deep Navy #071B4A, Haitian Blue #075CE5,
+   Signal Red #E20D24, Warm Gold #E1AD24, Cream #F7F2E8.
+   Type: Barlow Condensed kickers, DM Serif Display headlines, Inter body. */
+:root{
+  --navy:#071b4a; --blue:#075ce5; --red:#e20d24; --gold:#e1ad24; --cream:#f7f2e8;
+  --paper:#fff; --text:#142347; --muted:#4e5b70; --line:#ded8cc;
+  --serif:'DM Serif Display',Georgia,serif; --sans:'Inter',Arial,sans-serif; --label:'Barlow Condensed',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--text);font:1rem/1.6 var(--sans)}
+a{color:inherit}
+.wrap{width:min(780px,calc(100% - 40px));margin:auto}
+:focus-visible{outline:3px solid #448af2;outline-offset:3px}
+
+/* Header */
+header.site{background:linear-gradient(115deg,#071429,#071935 55%,#061025);color:#fff;border-bottom:3px solid var(--gold)}
+header.site .wrap{padding:18px 0 16px}
+.brand-kicker{display:block;font:700 .8rem/1.25 var(--label);text-transform:uppercase;letter-spacing:.16em;color:#f0c760;margin:0 0 4px}
+.brand{font-family:var(--serif);font-size:1.9rem;line-height:1;color:#fff;text-decoration:none;display:inline-block}
+.brand .a9{color:var(--gold)}
+header.site nav{margin-top:10px;display:flex;gap:18px;flex-wrap:wrap}
+header.site nav a{color:#d0dcf5;text-decoration:none;font-size:.9rem;font-weight:600;padding:.3rem 0}
+header.site nav a:hover{color:#fff;box-shadow:inset 0 -2px var(--gold)}
+
+/* Hero / intro */
+.hero{padding:34px 0 8px}
+.kicker{display:block;font:700 .92rem/1.25 var(--label);text-transform:uppercase;letter-spacing:.13em;color:#265391;margin:0 0 10px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0}
+h1{font-size:clamp(2.3rem,9vw,3.4rem);letter-spacing:-.02em;color:var(--navy)}
+h2{font-size:clamp(1.7rem,6.4vw,2.3rem);color:var(--navy)}
+h3{font-size:1.3rem;color:var(--navy)}
+.promise{font-size:1.08rem;max-width:60ch;margin:16px 0 0}
+.hooks{margin:26px 0 0;background:var(--navy);border-radius:10px;padding:20px 22px;color:#fff}
+.hooks p{font:italic 1.25rem/1.35 var(--serif);margin:0;color:#fff}
+.hooks p + p{margin-top:8px;color:#f0c760}
+
+/* Price + workbook cards */
+.cards{display:grid;gap:16px;margin:26px 0 6px}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:20px}
+.card .kicker{margin-bottom:6px}
+.price{font:3rem/1 var(--serif);color:var(--navy)}
+.price small{font:.95rem var(--sans);color:var(--muted)}
+.card p{color:var(--muted);margin:10px 0 0}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:47px;border-radius:6px;padding:.6rem 1.1rem;text-decoration:none;font-weight:700;font-size:.95rem;background:linear-gradient(180deg,#2171f3,#0a43b1);border:1px solid #6cafff;color:#fff;margin-top:14px}
+.button.gold{background:linear-gradient(180deg,#f0c14b,#d99a16);border-color:#a8740a;color:#231a02}
+.button + .button{margin-left:8px}
+
+/* Module + lesson list */
+.modil{margin:34px 0 0}
+.modil-head{border-bottom:2px solid var(--navy);padding-bottom:8px;margin-bottom:6px}
+.modil-head .kicker{margin-bottom:4px}
+.lessons{list-style:none;margin:0;padding:0}
+.lessons li{border-bottom:1px solid var(--line)}
+.lessons a,.lessons .soon{display:flex;gap:14px;align-items:baseline;padding:13px 4px;text-decoration:none}
+.lessons a:hover{background:#fff}
+.lnum{font:700 .95rem var(--label);letter-spacing:.08em;color:#265391;min-width:2.6rem}
+.ltitle{font-weight:600}
+.lstat{margin-left:auto;font:700 .78rem var(--label);text-transform:uppercase;letter-spacing:.1em;color:var(--muted);white-space:nowrap}
+.lstat.soon{color:#8a6d1a;background:#f7ead0;border:1px solid #e3cf9a;border-radius:99px;padding:.14rem .6rem}
+.lessons .soon{color:var(--muted)}
+
+/* Lesson pages */
+.lesson-head{padding:30px 0 4px}
+.beat{margin:30px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:20px}
+.beat-head{display:flex;align-items:center;gap:12px;border-bottom:2px solid var(--gold);padding-bottom:8px;margin-bottom:14px}
+.beat-num{font:700 1rem var(--label);letter-spacing:.1em;background:var(--navy);color:#fff;border-radius:6px;padding:.2rem .55rem}
+.beat-name{font:700 1.25rem var(--label);text-transform:uppercase;letter-spacing:.14em;color:var(--navy)}
+.beat p{margin:0 0 12px}
+.beat p:last-child{margin-bottom:0}
+.beat ul{margin:0 0 12px;padding-left:1.2rem}
+.beat li{margin-bottom:7px}
+.beat ul.check{list-style:none;padding-left:0}
+.beat ul.check li{padding-left:1.7rem;position:relative}
+.beat ul.check li::before{content:"\2610";position:absolute;left:0;color:#265391;font-weight:700}
+.kat{background:#0d2148;color:#f3ecd9;border-radius:8px;padding:16px 18px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.98rem;line-height:1.65;margin:0}
+.kat-title{font:700 1rem var(--label);letter-spacing:.12em;color:var(--gold);text-transform:uppercase;margin:0 0 10px}
+.srcnote{font-size:.85rem;color:var(--muted);margin-top:12px}
+video{width:100%;border-radius:8px;background:var(--navy);display:block}
+.resous{margin-top:14px}
+.prevnext{display:flex;justify-content:space-between;gap:12px;margin:30px 0 6px;flex-wrap:wrap}
+.prevnext a{font-weight:700;color:#0a4cac;text-decoration:none}
+.prevnext a:hover{text-decoration:underline}
+
+/* Footer */
+footer{background:#061433;color:#c5d4ef;margin-top:44px}
+footer .wrap{padding:26px 0 30px}
+footer .brand{font-size:1.4rem}
+footer p{margin:8px 0 0;font-size:.9rem}
+footer .gold{color:#f0c760}
+
+.vidwrap{position:relative;width:100%;aspect-ratio:16/9;background:var(--navy);border-radius:8px;overflow:hidden}
+.vidwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
