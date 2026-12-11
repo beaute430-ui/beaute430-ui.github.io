@@ -18,7 +18,7 @@
  linear-gradient(150deg,var(--glass),var(--depth));
  box-shadow:inset 5px 0 0 var(--red-trim),inset 0 2px 0 #fff8,
  inset 0 -2px 0 #e20d245c,inset 0 -7px 0 #02081b40,inset 0 -10px 19px #02081b40,0 8px 17px #02081b6e;
- font-size:clamp(1rem,2.2vw,1.2rem);letter-spacing:.035em;color:#fff;text-shadow:0 1px 3px #020819df;
+ font-size:clamp(1.04rem,2.2vw,1.22rem);letter-spacing:.04em;color:#fff;text-shadow:0 1px 1px #020819d9;
 }
 .segments-sec .org-node::before{
  inset:3px 5px auto 7px;height:36%;border-radius:12px 12px 54% 44%;
@@ -42,7 +42,7 @@
  .segments-sec .org-row::before{display:none}
  .segments-sec .org-row li::after{display:block}
  .segments-sec .org-row li{padding-inline:5px}
- .segments-sec .org-node{min-height:78px;padding:11px 7px;font-size:1rem}
+ .segments-sec .org-node{min-height:78px;padding:11px 7px;font-size:1.04rem}
 }
 @media(max-width:495px){
  .segments-sec .org-row{width:100%;max-width:370px;margin-inline:auto;row-gap:10px}

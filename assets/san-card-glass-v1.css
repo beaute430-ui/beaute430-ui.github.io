@@ -9,7 +9,7 @@
   --s9-card-face: linear-gradient(150deg, #15356c, #071b4a 61%, #050f29);
   --s9-card-rim: #c5ddff68;
   --s9-card-ink: #fff;
-  --s9-card-copy: #edf4ff;
+  --s9-card-copy: #f4f8ff;
   --s9-card-bevel: #02091c4a;
   --s9-card-edge: #eaf4ffb8;
   --s9-card-shadow: 0 3px 0 #030b206b, 0 13px 24px #02081b50;
@@ -59,7 +59,7 @@
   --s9-card-shadow: 0 3px 0 #071b4a19, 0 13px 25px #071b4a1d;
   --s9-card-bevel: #071b4a0b;
   --s9-card-ink: #071b4a;
-  --s9-card-copy: #12294e;
+  --s9-card-copy: #0c2449;
 }
 :is(.service-grid article:nth-child(3n+2),.work-card:nth-child(3n+2),#work .brief) {
   --s9-card-face: linear-gradient(151deg, #124b95, #0a285d 64%, #061539);
@@ -92,7 +92,7 @@
   --s9-card-shadow: 0 3px 0 #071b4a19, 0 13px 25px #071b4a1d;
   --s9-card-bevel: #071b4a0b;
   --s9-card-ink: #071b4a;
-  --s9-card-copy: #12294e;
+  --s9-card-copy: #0c2449;
 }
 #podcast .ep:nth-child(2) { --s9-card-face: linear-gradient(150deg,#fff 18%,#eff6ff 73%,#e0edff); }
 #podcast .ep:nth-child(3) { --s9-card-face: linear-gradient(145deg,#0644ac,#072457 96%); }
@@ -140,8 +140,9 @@
 #lessons .card p:not(.status,.eyebrow,.kicker),
 #podcast .ep p {
   color: var(--s9-card-copy);
-  font-size: max(1rem, 1em);
+  font-size: max(1.04rem, 1em);
   line-height: 1.53;
+  letter-spacing: .008em;
 }
 #podcast .ep b { color: var(--s9-card-ink); }
 :is(.service-grid article,.f-cat,.f-course,.f-offer-card) {
