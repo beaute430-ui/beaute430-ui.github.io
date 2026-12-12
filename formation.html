@@ -151,6 +151,19 @@
     .f-nav a { font-size: .92rem; }
     .f-search button { padding: 0 20px; }
   }
+  /* Keep the lesson overview readable in the phone layout. */
+  #pri { scroll-margin-top: 7.5rem; }
+  #pri .f-learning-list { list-style: none; margin: 1rem 0; padding: 0; }
+  #pri .f-learning-list li { padding: .72rem 0; border-bottom: 1px solid rgba(7,27,74,.15); }
+  #pri .f-learning-list li:first-child { padding-top: 0; }
+  #pri .f-learning-list strong, #pri .f-learning-pack strong { display: block; color: #071B4A; font-weight: 750; line-height: 1.35; }
+  #pri .f-learning-list li > span, #pri .f-learning-pack > span { display: block; color: #263853; line-height: 1.48; margin-top: .18rem; }
+  #pri .f-learning-pack { margin: 1rem 0 0; padding: .8rem .9rem; border: 1px solid rgba(7,92,229,.15);
+    border-inline-start: 3px solid #E20D24; border-radius: .75rem;
+    background: linear-gradient(125deg,rgba(255,255,255,.92),rgba(225,239,255,.67));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.95); }
+  @media (max-width: 370px) { #pri { scroll-margin-top: 9.5rem; } }
+
 </style>
 <link rel="stylesheet" href="assets/san-wordmark-v1.css"></head>
 <body>
@@ -348,17 +361,17 @@
     <h2>Enskri nan kou AI San Fòse a</h2>
     <div class="grid grid-2 mt">
       <div>
-        <div class="card">
+        <div class="card f-learning">
           <h3>Sa w ap aprann</h3>
-          <ul class="module">
-            <li><b>Sistèm nan an 8 etap:</b> metòd konplè a, depi foto orijinal la rive nan rezilta final la</li>
-            <li><b>5 Kòd Foto yo:</b> blòk konfigirasyon an ki fè ChatGPT travay tankou yon estidyo</li>
-            <li><b>8 kat pwomp kopye-kole:</b> ou kopye, ou kole, ou chanje non w, epi w fini</li>
-            <li><b>Lwa Thumbnail la:</b> kijan pou imaj ou yo atire klik la</li>
-            <li><b>Bank tit ak lejand:</b> tèks pare pou piblikasyon w yo</li>
-            <li><b>Checklist piblikasyon an:</b> lòd egzak la anvan w poste</li>
+          <ul class="f-learning-list">
+            <li><strong>Soti nan foto w pou rive nan yon pòtrè pwofesyonèl</strong><span>Swiv 8 etap yo, depi w chwazi foto a jouk ou fin prepare pòtrè a.</span></li>
+            <li><strong>5 kòd pou travay sou foto w</strong><span>Sèvi ak yo pou w di ChatGPT ki rezilta ou vle jwenn.</span></li>
+            <li><strong>8 pwomp ki pare pou sèvi</strong><span>Kopye yo, kole yo nan ChatGPT, epi adapte yo pou foto pa w.</span></li>
+            <li><strong>Yon imaj kouvèti ki fè moun anvi gade</strong><span>Aprann fè yon imaj ki klè menm sou yon ti ekran.</span></li>
+            <li><strong>Tit ak tèks pou pòs ou yo</strong><span>Pran modèl yo kòm pwen depa epi mete pawòl pa w ladan yo.</span></li>
+            <li><strong>Sa pou w verifye anvan w pibliye</strong><span>Swiv lis la pou w tcheke tout bagay nan bon lòd.</span></li>
           </ul>
-          <p class="mt">Kou a gen ladan l <b>Pak Kòmansman San 9 la</b>: dokiman 12 paj la ak tout pwomp yo an tèks, pou w travay menm san videyo.</p>
+          <p class="f-learning-pack"><strong>Pak Kòmansman <span class="san-lettering">San</span> 9 la vini ak kou a.</strong><span>Nan dokiman 12 paj la, ou jwenn tout pwomp yo alekri. Konsa, ou ka pratike menm lè w pa gade videyo a.</span></p>
           <div class="trust">
             <span>Pèman aletranje</span>
             <span>Pèman Ayiti</span>
