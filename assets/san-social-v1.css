@@ -1,0 +1,18 @@
+/* The individual platform colors are confined to these footer links. */
+.s9-social-footer{min-width:0}
+.foot .s9-academy-link{margin:8px 0 11px}
+.s9-social-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;margin:0;padding:0;gap:8px}
+.s9-social-list li{min-width:0}
+.s9-social-list .s9-social-youtube{grid-column:1/-1;--s9-edge:#ff6573;--s9-paint:#562332;--s9-icon:#c5182e}
+.s9-social-facebook{--s9-edge:#75abff;--s9-paint:#173667;--s9-icon:#205eca}
+.s9-social-instagram{--s9-edge:#f884c5;--s9-paint:#4b2659;--s9-icon:linear-gradient(145deg,#833ab4,#aa247a 52%,#bb472c)}
+.s9-social-tiktok{--s9-edge:#5eece1;--s9-paint:#143644;--s9-icon:#091724}
+.s9-social-linkedin{--s9-edge:#6ad1ff;--s9-paint:#173d57;--s9-icon:#096492}
+.foot a.s9-social-link{display:flex;align-items:center;gap:8px;min-height:46px;padding:5px 7px;color:#fff!important;text-decoration:none;border:1px solid var(--s9-edge);border-radius:9px;background:linear-gradient(155deg,var(--s9-paint),#101b35 87%);box-shadow:inset 0 1px 0 #ffffff30;line-height:1.14;font:700 .85rem/1.1 var(--sans,Inter,sans-serif)}
+.s9-social-link:hover,.s9-social-link:focus-visible{box-shadow:inset 0 1px 0 #ffffff88,0 0 0 2px var(--s9-edge);outline-offset:3px}
+.s9-social-icon{block-size:27px;inline-size:27px;flex:0 0 27px;display:grid;place-items:center;border-radius:6px;background:var(--s9-icon);border:1px solid #ffffff38}
+.s9-social-icon svg{display:block;fill:#fff;width:16px;height:16px}
+.s9-social-tiktok svg{filter:drop-shadow(-.7px -.4px 0 #25f4ee) drop-shadow(.7px .55px 0 #fe2c55)}
+.s9-social-label{min-width:0;overflow-wrap:anywhere}
+.s9-social-label small{display:block;margin-top:3px;color:#f3c8d0;font-weight:600;font-size:.7rem}
+@media(min-width:761px) and (max-width:950px){.s9-social-list{grid-template-columns:minmax(0,1fr)}}
